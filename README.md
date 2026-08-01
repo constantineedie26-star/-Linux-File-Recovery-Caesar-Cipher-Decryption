@@ -70,7 +70,7 @@ The objective is to investigate the system, decode the cipher, recover the decry
 
 ---
 
-# 🔎 Step 1 — Inspect the Working Directory
+# 🔎 Step 1-Inspect the Working Directory
 
 Display the current directory.
 
@@ -100,7 +100,7 @@ caesar
 
 ---
 
-# 📄 Step 2 — Read the Ransom Note
+# 📄 Step 2-Read the Ransom Note
 
 Display the contents of the README file.
 
@@ -116,7 +116,7 @@ The message informs the analyst that:
 
 ---
 
-# 📁 Step 3 — Navigate to the Suspicious Directory
+# 📁 Step 3-Navigate to the Suspicious Directory
 
 Move into the directory.
 
@@ -142,7 +142,7 @@ The hidden file **.leftShift3** is discovered.
 
 ---
 
-# 🔐 Step 4 — Read the Hidden File
+# 🔐 Step 4-Read the Hidden File
 
 View the encrypted contents.
 
@@ -154,7 +154,7 @@ The file contains text encrypted using a **Caesar Cipher**.
 
 ---
 
-# 🔄 Step 5 — Decode the Caesar Cipher
+# 🔄 Step 5-Decode the Caesar Cipher
 
 Use the Linux **tr** command to shift every character three places back.
 
@@ -174,7 +174,7 @@ The hidden message reveals the exact command needed to decrypt the encrypted fil
 
 ---
 
-# 🔓 Step 6 — Recover the Encrypted File
+# 🔓 Step 6-Recover the Encrypted File
 
 Return to the home directory.
 
@@ -195,7 +195,7 @@ The encrypted file is successfully recovered.
 
 ---
 
-# ✅ Step 7 — Verify Recovery
+# ✅ Step 7-Verify Recovery
 
 Confirm the recovered file exists.
 
@@ -255,19 +255,19 @@ Successful output confirms that the file has been decrypted.
 
 # 📸 Lab Walkthrough
 
-## 🖼 Screenshot 1 — Initial Investigation
+## 🖼 Screenshot 1-Initial Investigation
 
 > Kindly check the lab image here:https://imgur.com/a/01CI6Ss
 
 ---
 
-## 🖼 Screenshot 2 — Discovering the Hidden File & Decoding the Cipher
+## 🖼 Screenshot 2-Discovering the Hidden File & Decoding the Cipher
 
 > Kindly check the lab image here:https://imgur.com/a/sJiiZTz
 
 ---
 
-## 🖼 Screenshot 3 — Successful File Decryption
+## 🖼 Screenshot 3-Successful File Decryption
 
 > Kindly check the lab image here:https://imgur.com/a/M3yYiNx
 
@@ -300,20 +300,6 @@ Through this project I strengthened my understanding of:
 - OpenSSL Encryption & Decryption
 - Incident Response Workflow
 - Cybersecurity Investigation Methodology
-
----
-
-# 📜 Certificate Program
-
-**Google Cybersecurity Professional Certificate**
-
-Course Module:
-
-**Linux & SQL for Cybersecurity**
-
-Platform:
-
-**Google Cloud Skills Boost (Qwiklabs)**
 
 ---
 
